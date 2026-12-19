@@ -27,8 +27,3 @@ python3 watson_lab.py parse-nmap nombre-de-la-maquina/scans/inicial.xml
 
 Eso genera `inicial.resumen.md` junto al XML, con la tabla de puertos
 abiertos, versiones y qué comprobar después en cada servicio.
-
-## Cuando conectes tu ordenador por Tailscale
-
-Podré ejecutar esto contigo en tu máquina de laboratorio, revisar la
-salida y montar el siguiente script que necesite esa máquina concreta.
